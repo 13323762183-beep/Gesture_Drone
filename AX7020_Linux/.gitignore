@@ -1,0 +1,12 @@
+control_panel/settings.json
+control_panel/logs/
+external/
+models/
+deploy/
+build_support/
+boot/*.bin
+boot/*.ub
+boot/*.dtb
+hardware/
+__pycache__/
+*.pyc

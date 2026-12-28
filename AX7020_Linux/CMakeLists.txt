@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.10)
+project(ax7020_inference_check LANGUAGES CXX)
+find_package(OpenCV 4.8 REQUIRED COMPONENTS core dnn)
+add_executable(inference_bench benchmark.cpp)
+target_compile_features(inference_bench PRIVATE cxx_std_11)
+target_include_directories(inference_bench PRIVATE ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(inference_bench PRIVATE ${OpenCV_LIBS})

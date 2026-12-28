@@ -1,5 +1,7 @@
 # Gesture Drone：AX7020 板端手势控制无人机
 
+> **新版入口：** [AX7020_Linux](AX7020_Linux/README.md) 提供无需重训的板端预训练关键点识别、跟踪及统一控制面板源码。下文为历史 TinyCNN 版本，其油门/缓降参数不适用于新版。新版未公开捆绑工具链和离线运行包，部署依赖见新版说明。
+
 本项目使用 OV5640、ALINX AX7020（Zynq-7020）、WeAct ESP32-C3 与 XW-Drone，完成：
 
 ```text

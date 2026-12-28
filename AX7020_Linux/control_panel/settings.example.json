@@ -1,0 +1,16 @@
+{
+  "project": "..",
+  "weact_sketch": "../firmware/GestureFlightBridge",
+  "serial_dependency": ".",
+  "arduino_cli": "../external/arduino-cli.exe",
+  "arduino_config": "../external/arduino-cli.yaml",
+  "esptool": "../external/esptool.exe",
+  "boot_app0": "../external/boot_app0.bin",
+  "xsct": "../external/SDK/2019.1/bin/xsdb.bat",
+  "hw_server": "../external/SDK/2019.1/bin/hw_server.bat",
+  "ports": {
+    "AX7020": "COM11",
+    "WeAct": "COM12",
+    "飞控": "COM6"
+  }
+}
